@@ -1,148 +1,147 @@
 ---
 layout: default
+title: Teaching and research training
+excerpt: University of Sydney teaching, hands-on omics tutorials, and invited workshops and lectures from the Computational Systems Biology lab.
 ---
 
-<div class="container">
+<main class="teaching-page">
+    <header class="teaching-intro">
+        <div class="container teaching-intro-grid">
+            <div>
+                <h1>Teaching and research training</h1>
+                <p>How can we identify cell types in a single-cell dataset or infer which kinases are active from measurements of protein phosphorylation? Our teaching brings questions like these into data science courses and hands-on workshops.</p>
+            </div>
+            <nav class="teaching-nav" aria-label="On this page">
+                <a href="#university-teaching">University teaching</a>
+                <a href="#practical-tutorials">Practical tutorials</a>
+                <a href="#invited-teaching">Invited workshops and lectures</a>
+            </nav>
+        </div>
+    </header>
 
-    <h2>Teaching</h2>
-     
-    <!-- DATA3888 guest lecture -->
-    <div class="section row" style="background-color: #F9F9F9;">
-        <div class="col-md-12">
-            <h3><font color="#8B0000">Data Science Capstone (DATA3888), guest lecturer (2019 - present)</font></h3>
-            I guest lecturing on ensemble, semi-supervised, and deep learning in unit DATA3888, Data Science Capstone.
-            <br><br>
-            
-            <b>Lecture codes</b>
-            <li> <a href=""></a>Ensemble learning</li>
-            <li> <a href=""></a>Semi-supervised learning</li>
-            <br><br>
-            
-            <b>References</b><br><br>
-            <b><u>Yang, P.</u></b><sup>&dagger;</sup>, Ormerod, J., Liu, W., Ma, C., Zomaya, A., Yang, J. (2018) 
-			AdaSampling for positive-unlabeled and label noise learning with bioinformatics applications.
-			<b><i>IEEE Transactions on Cybernetics</b></i>, doi:10.1109/TCYB.2018.2816984
-			[<a href="http://www.maths.usyd.edu.au/u/pengyi/publication/AdaSampling_v11.pdf">PDF</a>],
-			[<a href="https://github.com/PengyiYang/AdaSampling">Repo</a>]
-            <br><br>
+    <section class="teaching-section" id="university-teaching">
+        <div class="container">
+            <h2>University teaching</h2>
+            <p class="teaching-summary">Pengyi Yang’s teaching at the University of Sydney spans unit design, guest lectures and supervision of independent research projects.</p>
+            <div class="teaching-columns">
+                <div>
+                    <h3>Postgraduate units</h3>
+                    <ul class="teaching-units">
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/OLET5602">Computational Analysis for Omics Data</a></h4>
+                            <p class="teaching-meta">OLET5602 · Unit designer and coordinator · 2020–2024</p>
+                            <p>Students applied computational methods to single-cell and multi-omics data, presented their findings in groups and wrote a final project report.</p>
+                        </li>
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/DATA5702">Data Science Research Project A</a></h4>
+                            <p class="teaching-meta">DATA5702 · Project supervisor · 2023–2025</p>
+                            <p>Students developed their own research questions and received feedback on study design, choice of methods and interpretation of results.</p>
+                        </li>
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/STAT5003">Computational Statistical Methods</a></h4>
+                            <p class="teaching-meta">STAT5003 · Lecturer · 2016–2018</p>
+                            <p>Computational approaches to statistical learning and inference, including clustering, resampling and prediction.</p>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Undergraduate units</h3>
+                    <ul class="teaching-units">
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/DATA1901">Foundations of Data Science (Advanced)</a></h4>
+                            <p class="teaching-meta">DATA1901 · Guest lecturer · 2023</p>
+                            <p>Single-cell and multi-omics case studies introduced students to applications of statistical learning in biology.</p>
+                        </li>
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/DATA3888">Data Science Capstone</a></h4>
+                            <p class="teaching-meta">DATA3888 · Guest lecturer · 2019–2024</p>
+                            <p>Guest lectures covered ensemble, semi-supervised and deep learning. AdaSampling illustrates how to train a classifier when labels are incomplete or noisy.</p>
+                            <p class="teaching-links"><a href="https://doi.org/10.1109/TCYB.2018.2816984">AdaSampling paper</a><a href="https://www.maths.usyd.edu.au/u/pengyi/publication/AdaSampling_v11.pdf">Author PDF</a><a href="https://github.com/PYangLab/AdaSampling">R package on GitHub</a></p>
+                        </li>
+                        <li>
+                            <h4><a href="https://www.sydney.edu.au/units/QBIO2001">Molecular Systems Biology</a></h4>
+                            <p class="teaching-meta">QBIO2001 · Curriculum co-developer and lecturer · 2018–2022</p>
+                            <p>Lectures and <a href="#clustering">practical exercises</a> used clustering to explore gene expression and reconstruct biological networks.</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </div>
-        <br>
-    </div>
-    <br>        
-    
-    <!-- QBIO2001 -->
-    <div class="section row" style="background-color: #F9F9F9;">
-        <div class="col-md-12">
-            <h3><font color="#8B0000">Molecular Systems Biology (QBIO2001), lecturer (2018 - present)</font></h3>
-            I'm a lecturer of Molecular Systems Biology (QBIO2001) jointly offered by the School of Mathematics and Statistics, and Life and Environmental Sciences.
-            <br><br>
-            
-            <b>Lecture codes</b>
-     			<li>Biological network reconstruction and visualisation (<a href="http://www.maths.usyd.edu.au/u/pengyi/teaching/Clustering.html">html</a>, <a href="http://www.maths.usyd.edu.au/u/pengyi/teaching/Clustering.Rmd">Rmd</a>)</li>
-     			<li>Biological network analysis and visualisation (<a href="http://www.maths.usyd.edu.au/u/pengyi/teaching/Kmeans.html">html</a>, <a href="http://www.maths.usyd.edu.au/u/pengyi/teaching/Kmeans.Rmd">Rmd</a>)</li>
-            <br><br>
-            
-            <b>References</b><br><br>
-			<b><u>Yang, P.</b></u><sup>&dagger;</sup>, Zheng, X., Jayaswal, V., Hu, G., Yang, J. & Jothi, R. (2015). 
-			Knowledge-based analysis for detecting key signaling events from time-series phosphoproteomics data. 
-			<b><i>PLoS Computational Biology</i></b>, 11(8), e1004403.
-			[<a href="https://doi.org/10.1371/journal.pcbi.1004403">Full Text</a>],
-            [<a href="https://github.com/PYangLab/ClueR">Github Repo</a>],
-            [<a href="https://CRAN.R-project.org/package=ClueR">CRAN R package</a>]
-            <br><br>
-        </div>
-        <br>
-    </div>
-    <br>       
-    
-    <!-- STAT5003 -->
-    <div class="section row" style="background-color: #F9F9F9;">
-        <div class="col-md-12">
-            <h3><font color="#8B0000">Computational Statistical Methods (STAT5003), lecturer (2016 - 2018)</font></h3>
-            I was the lecturer of Computational Statistical Methods (STAT5003), from 2016 - 2018, offered by the School of Mathematics and Statistics. Find more details regarding this unit <a href="https://www.sydney.edu.au/units/STAT5003">here</a>.
-            <br><br>
-        </div>
-        <br>
-    </div>
-    <br>
-    
-    
-    <h2>Workshops & Tutorials</h2>
-    
-<!--    
-    <h3>Single-cell data analysis</h3>
-    <ul>
-        <li><b>CITE-seq data analysis using CiteFuse</b> (<a href="https://sydneybiox.github.io/CiteFuse/index.html">https://sydneybiox.github.io/CiteFuse/index.html</a>)
-        <br>
-        CiteFuse package is designed for joint analysis of RNA and ADT data captured by CITE-seq technique in single cells.
-        </li><br>
-        
-            <b>Cepo tutorials</b>
-            Cepo is a method for detecting cell identity genes from single-cell RNA-seq data.
-            <br>
-            <li> <a href="https://pyanglab.github.io/PhosR/articles/web/PhosR_STAR_protocols.html">PhosR STAR Protocol</a></li>
-            <li> <a href="https://pyanglab.github.io/PhosR/">PhosR Vignette</a></li>
-            <li> <a href="https://sydneybiox.github.io/BIS2019_PhosR/index.html">PhosR BioinfoSummer 2019 tutorial</a> </li>
-            <br><br>
-    </ul>
-    <br>
--->    
-    
-    <!-- Single Cell Plus -->
-    <div class="section row" style="background-color: #F9F9F9;">
-        <div class="image col-md-1">
-            <img class="img-responsive" src="/resources/image/Cepo.png"/ Align="Left">
-        </div>
-        <div class="col-md-11">
-            <h3><font color="#8B0000">Single Cell Plus, a generic pipeline</font></h3>
-            This tutorial introduces a collection of methods and tools our group has developed for analysing single-cell omics data.
-            <br><br>
-            
-            <b>Single Cell Plus toturial</b>
-            <li> <a href="https://sydneybiox.github.io/BIS2019_SC/index.html">Single Cell Plus, BioinfoSummer 2019</a></li>
-            <br><br>
-        </div>
-        <br>
-    </div>
-    <br>    
-    
-    <!-- PhosR -->
-    <div class="section row" style="background-color: #F9F9F9;">
-        <div class="image col-md-1">
-            <img class="img-responsive" src="/resources/image/PhosR.png"/ Align="Left">
-        </div>
-        <div class="col-md-11">
-            <h3><font color="#8B0000">Phosphoproteomics data analysis using PhosR</font></h3>
-            PhosR is an R package designed for phosphoproteomics data analysis. The PhosR repo provides the installation of the package and contains examples and tutorials for common analysis steps performed for phosphoproteomics datasets.
-            <br><br>
-        
-            <b>PhosR tutorials</b>
-            <li> <a href="https://pyanglab.github.io/PhosR/articles/web/PhosR_STAR_protocols.html">PhosR STAR Protocol</a></li>
-            <li> <a href="https://pyanglab.github.io/PhosR/">PhosR Vignette</a></li>
-            <li> <a href="https://sydneybiox.github.io/BIS2019_PhosR/index.html">PhosR BioinfoSummer 2019 tutorial</a> </li>
-            <br><br>
-            
-            <b>PhosR package repositories</b>
-            <li> <a href="https://github.com/PYangLab/PhosR">PhosR Github Repo</a></li>
-            <li> <a href="https://bioconductor.org/packages/PhosR/">PhosR Bioconductor</a></li>   
-            <br><br>
-            
-            <b>PhosR references</b><br><br>
-            <b>Kim, H.</b><sup>&#10018;</sup>, <b>Kim, T.</b><sup>&#10018;</sup>, Hoffman, N., <b>Xiao, D.</b>, James, D., Humphrey, S. & <b><u>Yang, P.</b></u><sup>&dagger;</sup> (2021)
-            PhosR enables processing and functional analysis of phosphoproteomic data.
-            <b><i>Cell Reports</i></b>, 34(8), 108771.
-            [<a href="https://doi.org/10.1016/j.celrep.2021.108771">Full Text</a>]
-            <br><br>
-            
-            <b>Kim, H.</b>, <b>Kim, T.</b>, <b>Xiao, D.</b> & <b><u>Yang, P.</b></u><sup>&dagger;</sup> (2021)
-            Protocol for the processing and downstream analysis of phosphoproteomic data with PhosR.
-            <b><i>STAR Protocols</i></b>, 2(2), 100585.
-            [<a href="https://doi.org/10.1016/j.xpro.2021.100585">Full Text</a>]
-            <br><br>
-        </div>
-        <br>
-    </div>
-    <br>
-     
-</div>
+    </section>
 
+    <section class="teaching-section teaching-tutorials" id="practical-tutorials">
+        <div class="container">
+            <h2>Practical tutorials</h2>
+            <div class="teaching-guides">
+                <article>
+                    <h3>Single-cell RNA sequencing</h3>
+                    <p>Work through quality control on two mouse liver datasets, integrate them with scMerge and explore the combined data.</p>
+                    <a href="https://sydneybiox.github.io/BIS2019_SC/index.html">Single Cell Plus workshop</a>
+                </article>
+                <article>
+                    <h3>Phosphoproteomics with PhosR</h3>
+                    <p>Use published datasets to practise normalisation and imputation, then infer kinase activity and predict kinase substrates.</p>
+                    <ul>
+                        <li><a href="https://sydneybiox.github.io/BIS2019_PhosR/index.html">BioInfoSummer workshop</a></li>
+                        <li><a href="https://pyanglab.github.io/PhosR/articles/web/PhosR_STAR_protocols.html">Step-by-step PhosR tutorial</a></li>
+                    </ul>
+                    <details>
+                        <summary>Software and papers</summary>
+                        <ul>
+                            <li><a href="https://pyanglab.github.io/PhosR/">PhosR documentation</a></li>
+                            <li><a href="https://bioconductor.org/packages/PhosR/">Bioconductor package</a> and <a href="https://github.com/PYangLab/PhosR">source code</a></li>
+                            <li><a href="https://doi.org/10.1016/j.celrep.2021.108771">Method paper in <i>Cell Reports</i></a></li>
+                            <li><a href="https://doi.org/10.1016/j.xpro.2021.100585">Published protocol in <i>STAR Protocols</i></a></li>
+                        </ul>
+                    </details>
+                </article>
+                <article id="clustering">
+                    <h3>Clustering and biological networks</h3>
+                    <p>Compare clustering methods on gene expression data, then use k-means and fuzzy c-means to reconstruct networks. Each exercise includes editable R Markdown code.</p>
+                    <ul>
+                        <li><a href="https://www.maths.usyd.edu.au/u/pengyi/teaching/Clustering.html">Clustering methods</a> (<a href="https://www.maths.usyd.edu.au/u/pengyi/teaching/Clustering.Rmd" aria-label="R Markdown for clustering methods">Rmd</a>)</li>
+                        <li><a href="https://www.maths.usyd.edu.au/u/pengyi/teaching/Kmeans.html">Network reconstruction</a> (<a href="https://www.maths.usyd.edu.au/u/pengyi/teaching/Kmeans.Rmd" aria-label="R Markdown for network reconstruction">Rmd</a>)</li>
+                    </ul>
+                    <details>
+                        <summary>Related method and software</summary>
+                        <p>ClueR evaluates clusters in time-course data to identify kinases or pathways associated with each cluster.</p>
+                        <p class="teaching-links"><a href="https://doi.org/10.1371/journal.pcbi.1004403">ClueR paper</a><a href="https://cran.r-project.org/package=ClueR">CRAN package</a><a href="https://github.com/PYangLab/ClueR">Source code</a></p>
+                    </details>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="teaching-section" id="invited-teaching">
+        <div class="container">
+            <h2>Invited workshops and lectures</h2>
+            <ul class="teaching-events">
+                <li>
+                    <span class="teaching-year">2026</span>
+                    <div>
+                        <h3><a href="https://pyanglab.github.io/MultiTaskOmics/">Deep dive into multi-task deep learning for single-cell multimodal omics data analysis</a></h3>
+                        <p>ABACBS workshop, Melbourne, 20 November. Explore M3, scMultiBench and Matilda for integrating multimodal data, benchmarking methods and classifying cells.</p>
+                        <p class="teaching-links"><a href="https://pyanglab.github.io/MultiTaskOmics/">Open workshop materials</a><a href="https://www.abacbs.org/workshops-2026-call">ABACBS 2026 workshop programme</a></p>
+                    </div>
+                </li>
+                <li>
+                    <span class="teaching-year">2026</span>
+                    <div><h3><a href="https://www.uni.lu/lcsb-en/events/artificial-intelligence-for-bioscientific-research-prof-pengyi-yang/">Deep learning methods for integrative analysis of single-cell omics data</a></h3>
+                    <p>Online lecture in the <i>Artificial Intelligence for Bioscientific Research</i> series, Luxembourg Centre for Systems Biomedicine.</p></div>
+                </li>
+                <li>
+                    <span class="teaching-year">2024</span>
+                    <div><h3>Multimodal single-cell omics</h3><p>Workshop at the Institute of Human Genetics (IGH), CNRS, France.</p></div>
+                </li>
+                <li>
+                    <span class="teaching-year">2024</span>
+                    <div><h3>Single-cell omics data analysis</h3><p>Workshop at Duke-NUS Medical School, Singapore.</p></div>
+                </li>
+                <li>
+                    <span class="teaching-year">2024</span>
+                    <div><h3><a href="https://www.abacbs.org/conference2024/workshop">Phosphoproteomics data analysis with PhosR</a></h3><p>BioCAsia-supported workshop at the Australian Bioinformatics and Computational Biology Society conference, Sydney.</p></div>
+                </li>
+            </ul>
+        </div>
+    </section>
+</main>
